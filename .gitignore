@@ -1,0 +1,19 @@
+# Environment
+.env
+*.local
+
+# Dependencies
+node_modules/
+
+# Build
+build/
+
+# Logs
+*.log
+
+# Wrangler (敏感配置，不要提交)
+.wrangler/
+
+# OS
+.DS_Store
+Thumbs.db
